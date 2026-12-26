@@ -1,6 +1,6 @@
 # Hi, I'm Marcin Stępkowski 👋
 
-[LinkedIn](https://www.linkedin.com/in/marcin-st%C4%99pkowski-549387418/)
+[LinkedIn](https://www.linkedin.com/in/marcin-stepkowski/)
 
 Welcome to my profile, and thanks for stopping by! I build things end to end: the API, the interface and sometimes the device it runs on.
 

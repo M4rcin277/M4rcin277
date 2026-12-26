@@ -6,7 +6,7 @@ Welcome to my profile, and thanks for stopping by! I build things end to end: th
 
 Third-year Computer Science in Engineering student at AGH University of Krakow. I work mainly with Python, FastAPI and React, and I enjoy designing clear, well-structured REST APIs the most. I keep exploring new technologies and learn them by using them in real projects. I also design 3D models and build ESP32 devices at AGH Rapid Prototyping, a student research club.
 
-**Looking for:** a backend (Python) or full-stack internship. Also open to CAD design.
+#**Looking for:** a backend (Python) or full-stack internship. Also open to CAD design.
 
 ## Projects
 
